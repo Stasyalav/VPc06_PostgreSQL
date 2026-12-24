@@ -1,0 +1,18 @@
+# Локальные секреты и параметры подключения.
+.env
+
+# Виртуальные окружения Python.
+venv/
+.venv/
+
+# Служебные файлы Python.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Результаты инструментов и IDE.
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.vscode/
